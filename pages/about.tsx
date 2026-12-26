@@ -3,7 +3,7 @@ import Header from '../components/Header'
 import Footer from '../components/Footer'
 
 export default function About() {
-  const siteUrl = 'https://ismail-groupe-7t6g3zjoq-ismail-group.vercel.app'
+  const siteUrl = 'https://ismail-groupe-ai-ismail-group.vercel.app'
 
   const schemaData = {
     '@context': 'https://schema.org',

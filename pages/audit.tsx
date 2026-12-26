@@ -14,7 +14,7 @@ type AuditResult = {
   note: string
 }
 
-const BUY_URL = 'https://izo-king.myshopify.com/products/shopify-store-revenue-leak-audit-24-hour-action-report'
+const BUY_URL = '/contact'
 
 export default function AuditPage() {
   const [url, setUrl] = useState('')
@@ -49,14 +49,14 @@ export default function AuditPage() {
         <title>Free Shopify Store Audit — Find Revenue Leaks | Ismail Group</title>
         <meta name="description" content="Run a free storefront audit for Shopify and see the most important conversion, SEO, trust and technical issues before spending more on traffic." />
         <meta name="robots" content="index,follow" />
-        <link rel="canonical" href="https://ismail-groupe-fq8ooye07-ismail-group.vercel.app/audit" />
+        <link rel="canonical" href="https://ismail-groupe-ai-ismail-group.vercel.app/audit" />
       </Head>
 
       <main className="min-h-screen bg-slate-950 text-white">
         <section className="border-b border-white/10">
           <div className="mx-auto max-w-6xl px-5 py-5 flex items-center justify-between">
             <a href="/" className="font-semibold tracking-tight">Ismail Group</a>
-            <a href={BUY_URL} className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-slate-200">Get the 24-Hour Report — $49</a>
+            <a href={BUY_URL} className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-slate-200">Ask for the full report</a>
           </div>
         </section>
 
@@ -94,7 +94,7 @@ export default function AuditPage() {
                 <div className="text-sm text-slate-400">Store score</div>
                 <div className="mt-2 text-6xl font-bold">{result.score}</div>
                 <div className="mt-1 text-slate-400">/ 100</div>
-                <a href={BUY_URL} className="mt-6 block rounded-xl bg-white px-4 py-3 text-sm font-bold text-slate-950">Get the full report — $49</a>
+                <a href={BUY_URL} className="mt-6 block rounded-xl bg-white px-4 py-3 text-sm font-bold text-slate-950">Ask for the full report</a>
               </div>
 
               <div className="rounded-3xl border border-white/10 bg-white/5 p-5 md:p-7">

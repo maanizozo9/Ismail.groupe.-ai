@@ -3,7 +3,7 @@ import Header from '../components/Header'
 import Footer from '../components/Footer'
 
 export default function Privacy() {
-  const siteUrl = 'https://ismail-groupe-7t6g3zjoq-ismail-group.vercel.app'
+  const siteUrl = 'https://ismail-groupe-ai-ismail-group.vercel.app'
 
   return (
     <>
@@ -45,7 +45,7 @@ export default function Privacy() {
               <p>We use administrative, technical, and physical security measures to protect your personal information.</p>
 
               <h2>6. Contact Us</h2>
-              <p>If you have questions or comments about this Privacy Policy, please contact us at support@ismailgroupai.com</p>
+              <p>If you have questions or comments about this Privacy Policy, please contact us at ismail.groupe39@gmail.com</p>
             </div>
           </section>
         </main>

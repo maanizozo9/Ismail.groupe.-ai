@@ -3,7 +3,7 @@ import Header from '../components/Header'
 import Footer from '../components/Footer'
 
 export default function Terms() {
-  const siteUrl = 'https://ismail-groupe-7t6g3zjoq-ismail-group.vercel.app'
+  const siteUrl = 'https://ismail-groupe-ai-ismail-group.vercel.app'
 
   return (
     <>
@@ -38,7 +38,7 @@ export default function Terms() {
               <p>In no event shall Ismail Group AI or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on Ismail Group AI's website.</p>
 
               <h2>5. Contact Us</h2>
-              <p>If you have any questions about these Terms of Service, please contact us at support@ismailgroupai.com</p>
+              <p>If you have any questions about these Terms of Service, please contact us at ismail.groupe39@gmail.com</p>
             </div>
           </section>
         </main>
